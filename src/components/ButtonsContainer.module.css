@@ -1,0 +1,16 @@
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  background-color: rgb(169, 169, 169);
+}
+
+.button {
+  width: 48px;
+  height: 48px;
+  margin: 5px;
+  border-radius: 4px;
+  background-color: rgb(221, 221, 221);
+  font-weight: 800;
+  font-size: 15px;
+}
